@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Manual Instructions: USS Enterprise Diagnostics (Aspire + Dapr Workflow)
 
 Step-by-step instructions for building an Aspire workflow application that diagnoses 3 USS Enterprise subsystems in parallel, prioritizes the results, and notifies the bridge if the priority is urgent. All activities use randomly generated mock data.
